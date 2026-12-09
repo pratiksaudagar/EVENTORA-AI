@@ -1,0 +1,6 @@
+{
+  "name": "EVENTORA AI",
+  "description": "Intelligent Multi-Agent Event Planner powered by Mastermind, Workhorse, and Devil's Advocate AI agents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
